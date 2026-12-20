@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @Zheng-QianChen 郑芊宸
-- 👀 I’m interested in ...
+- 👀 I’m interested in everything
 - 🌱 I’m currently learning Material Science and Enginearing
-- 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me TEL(15815836773) E-MAIL(gz1999zqc@163.com)
 
 <!---
